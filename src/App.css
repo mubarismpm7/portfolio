@@ -1,0 +1,7 @@
+#profile{
+    transition: transform 1s;
+}
+
+#profile:hover{
+    transform: scale(1.2);
+}
